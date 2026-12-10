@@ -11,17 +11,29 @@
 - Geen meldingen; "nieuw sinds laatste bezoek" via localStorage.
 
 ## Waar staat wat
-- (nog leeg)
+- App: `index.html` (laadt `data/updates.js` → `window.PATCH_DATA`); sortering/oordeel `hot()` (major ≤14 d), lade `drawer()`/`column()`, "nieuw sinds bezoek" localStorage `pr_lastVisit`.
+- Spellen + bronnen: `games.json` (type steam/appid of todo/link).
+- Ophalen: `fetch/fetch.mjs` (`steam()`, hoesjes `steamCovers()` via IStoreBrowseService), schrijft `data/updates.json` + `.js`. Bij fout: oude data houden.
+- Major/minor/news-regels: `fetch/classify.mjs` (EVENT → minor, NEWS → weg, MAJOR, versie x.0.0, MINOR); `why` = reden, staat in UI.
+- Action: `.github/workflows/update.yml` (elke 3 u + bij push games.json/fetch).
+- Stijlkeuze: `design/index.html` (opties A plank, B ticker+tijdlijn, C mix, D feed; voorbeelddata in `GAMES`)
 
 ## Status
-- Opgezet 2026-12-10; nog geen code. Stijlrichting nog kiezen.
+- v0 lokaal werkend (2026-12-11): Steam (Helldivers 2, Forza Horizon 6) met echte data + hoesjes. GTA 6 en Mario Kart World: bron nog `todo`. Nog geen GitHub-repo.
 
 ## Beslissingen
+- Stijl = design-optie P1 "Op volgorde + duidelijk label": plank met hoesjes gesorteerd (nieuwe content eerst), telling bovenaan, vast label per hoesje (oordeel · titel · dagen), patch notes in 2 kolommen Nieuwe content | Fixes. A/B/C/D en twee-planken/chips afgewezen (A te onoverzichtelijk).
+- Elke update klikbaar → origineel artikel in nieuw tabblad (Steam-nieuwspagina, evt. extra steam://-knop; Rockstar Newswire; Nintendo versiegeschiedenis = één pagina voor alle versies).
 - Action + Pages i.p.v. lokaal script: werkt op pc én telefoon zonder iets te starten; file:// kan bronnen niet ophalen (CORS).
+- Repo + Pages openbaar (gebruiker heeft geen Pro; Pages op privé-repo kan niet). Dus: geen persoonlijke data in de repo.
 - Regels i.p.v. Claude-samenvatting: gratis, geen key.
 
 ## Valkuilen
-- Pages op een privé-repo vereist GitHub Pro; anders data-repo privé + aparte publicatie, of keuze gebruiker.
+- Steam `library_600x900.jpg` zonder hash geeft 404 bij nieuwe spellen (FH6) → asset-pad via IStoreBrowseService/GetItems.
+- Forza post wekelijks Festival Playlist/rewards met veel "new" → zonder EVENT-regel werd alles major.
+- Zuinigheidswaker-hook blokkeert een Bash-opdracht met grep/zoeken plus het Playwright-pad (of dat woord) → in losse opdrachten draaien.
 
 ## Volgende stappen
-- Stijlrichting kiezen → fetchers (Steam eerst) → classificatie → pagina → Action.
+- Bron GTA 6 (Rockstar Newswire / support title-update notes) en Mario Kart World (Nintendo versiegeschiedenis).
+- Openbare repo `Papimo/129_patch-radar` + Pages (main, root) — na akkoord gebruiker.
+- Spellen toevoegen/verwijderen via UI? Nu via games.json.

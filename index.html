@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Patch Radar</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='3' width='22' height='26' rx='3' fill='%23ffb020'/><path d='M10 21l4-6 3 4 5-8' stroke='%231d1300' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>
+:root{--major:#ffb020;--ok:#3ddc97;--ink:#eef1f7;--dim:#8a93a8;--line:#2a2f3c;--HOT_DAYS:14}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{color:var(--ink);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(1200px 520px at 50% -10%,#2a2233,#0e0d12 70%) fixed #0e0d12}
+a{color:inherit}
+header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:24px 40px 6px}
+.logo{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:21px}
+.logo i{font-style:normal;color:var(--major)}
+.sum{display:flex;gap:10px;flex-wrap:wrap;padding:6px 40px 0}
+.sum span{font-size:13px;padding:5px 12px;border-radius:99px;background:#1c1a24;border:1px solid #2c2936;color:#c9cede}
+.sum b{color:var(--major)}
+.sum b.q{color:#aab2c6}
+/* plank */
+.shelfwrap{overflow-x:auto;padding:0 20px;scrollbar-width:thin}
+.shelf{display:flex;gap:30px;padding:30px 20px 0;min-width:max-content}
+.item{width:190px;cursor:pointer;display:flex;flex-direction:column}
+.cover{position:relative;aspect-ratio:2/3;border-radius:10px;overflow:hidden;background:#222;box-shadow:0 10px 24px rgba(0,0,0,.55);transition:transform .25s,filter .25s}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .fb{position:absolute;inset:0;background:radial-gradient(120% 70% at 80% 10%,var(--gc),transparent 60%),linear-gradient(160deg,#1a1d27 30%,#000)}
+.cover .fb b{position:absolute;left:14px;right:12px;bottom:34px;font-weight:900;text-transform:uppercase;line-height:.95;font-size:22px}
+.cover .pl{position:absolute;right:8px;bottom:8px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;background:rgba(0,0,0,.6);padding:2px 6px;border-radius:4px}
+.item.quiet .cover{filter:saturate(.35) brightness(.6)}
+.item.hot .cover{box-shadow:0 0 0 2px var(--major),0 0 36px rgba(255,176,32,.5),0 10px 24px rgba(0,0,0,.6)}
+.item:hover .cover,.item.sel .cover{transform:translateY(-8px)}
+.item.sel.quiet .cover{filter:none}
+.board{height:18px;margin:0 20px;background:linear-gradient(#5a3e28,#3a271a);border-radius:3px;box-shadow:0 12px 26px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.12)}
+.shelf.labels{padding-top:12px;padding-bottom:4px}
+.lab{width:190px;font-size:12.5px;color:#aeb5c6;display:flex;flex-direction:column;gap:5px;align-items:flex-start;cursor:pointer}
+.lab b{color:var(--ink);font-size:14px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lab .age{color:var(--dim)}
+.verdict{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;white-space:nowrap}
+.verdict.go{background:var(--major);color:#1d1300}
+.verdict.meh{background:#232838;color:#9aa3b8}
+.verdict.none{background:transparent;border:1px dashed #3a4153;color:#8a93a8}
+.new-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok);margin-left:6px;vertical-align:1px}
+/* lade */
+.drawer{margin:26px 40px 40px;background:rgba(20,22,30,.92);border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+.drawer h2{margin:0 0 8px;font-size:21px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.drawer .err{color:#ff9d7a;font-size:13px}
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:6px}
+.cols h3{margin:6px 0 2px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
+.list{list-style:none;margin:0;padding:0}
+.list li{border-top:1px solid #232838}
+.list a.e{display:block;text-decoration:none;padding:10px 10px;margin:0 -10px;border-radius:8px;position:relative;transition:background .15s}
+.list a.e:hover{background:#1f2331}
+.list .d{color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums}
+.list .t{font-weight:650;padding-right:70px}
+.list a.e:hover .t{text-decoration:underline;text-decoration-color:rgba(255,176,32,.6);text-underline-offset:3px}
+.list p{margin:4px 0 0;color:#b6bdcd;font-size:13.5px}
+.list.min p{font-size:12.5px}
+.list .go{position:absolute;right:10px;top:10px;font-size:11px;color:var(--dim)}
+.list a.e:hover .go{color:var(--major)}
+.list .why{font-size:11px;color:#6f7790;margin-top:3px}
+.list .app{font-size:11.5px;color:#9aa3b8;display:inline-block;margin:0 0 8px;text-decoration:none;border:1px solid #333a4c;border-radius:6px;padding:1px 7px}
+.list .app:hover{border-color:var(--major);color:var(--major)}
+.empty{color:var(--dim);font-size:13.5px;padding:10px 0}
+.more{background:none;border:1px solid #333a4c;color:#aab2c6;border-radius:8px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;margin-top:8px}
+footer{padding:0 40px 30px;color:#5d6478;font-size:12px}
+@media (max-width:700px){
+  header,.sum{padding-left:18px;padding-right:18px}
+  .shelfwrap{padding:0}
+  .shelf{gap:16px;padding-left:18px;padding-right:18px}
+  .item,.lab{width:130px}
+  .cover .fb b{font-size:16px}
+  .verdict{font-size:9.5px;letter-spacing:.03em;padding:3px 7px}
+  .board{margin:0 6px}
+  .drawer{margin:20px 10px 30px;padding:14px 14px}
+  .cols{grid-template-columns:1fr;gap:10px}
+  footer{padding:0 18px 24px}
+}
+</style>
+</head>
+<body>
+<header><span class="logo">Patch<i>·</i>Radar</span><span class="sub" id="sub" style="color:var(--dim);font-size:13px"></span></header>
+<div class="sum" id="sum"></div>
+<div class="shelfwrap"><div class="shelf" id="shelf"></div><div class="board"></div><div class="shelf labels" id="labels"></div></div>
+<div id="drawer"></div>
+<footer>Major/minor wordt automatisch bepaald op basis van titel en tekst van de patch notes; soms een misser. Klik op een update voor het originele artikel.</footer>
+
+<script src="data/updates.js"></script>
+<script>
+const HOT_DAYS = 14;
+const D = window.PATCH_DATA || { games: [], generated: null };
+const now = Date.now();
+const days = iso => Math.floor((now - Date.parse(iso)) / 864e5);
+const ago = iso => { const n = days(iso); return n <= 0 ? 'vandaag' : n === 1 ? 'gisteren' : `${n} dagen geleden`; };
+const fmt = iso => new Date(iso).toLocaleDateString('nl-NL', { day: 'numeric', month: 'short', year: new Date(iso).getFullYear() !== new Date().getFullYear() ? 'numeric' : undefined });
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// "nieuw sinds je vorige bezoek"
+const prevVisit = +localStorage.getItem('pr_lastVisit') || 0;
+localStorage.setItem('pr_lastVisit', String(now));
+const isNew = u => prevVisit && Date.parse(u.date) > prevVisit;
+
+const lastMajor = g => g.updates.find(u => u.kind === 'major');
+const hot = g => { const m = lastMajor(g); return !!m && days(m.date) <= HOT_DAYS; };
+const games = [...D.games].sort((a, b) =>
+  (hot(b) - hot(a)) || ((b.updates[0]?.date || '').localeCompare(a.updates[0]?.date || '')));
+let sel = games[0]?.id;
+
+function verdict(g) {
+  if (!g.updates.length) return g.source === 'todo' ? '<span class="verdict none">Bron volgt</span>' : '<span class="verdict meh">Geen updates</span>';
+  return hot(g) ? '<span class="verdict go">▶ Opstarten waard</span>' : '<span class="verdict meh">Alleen kleine updates</span>';
+}
+function cover(g) {
+  const fb = `<div class="fb" style="--gc:${esc(g.color)}"><b>${esc(g.name)}</b></div>`;
+  const img = g.cover ? `<img src="${esc(g.cover)}" alt="" loading="lazy" onerror="this.remove()">` : '';
+  return `<div class="cover">${fb}${img}<span class="pl">${esc(g.platform)}</span></div>`;
+}
+function label(g) {
+  const u = hot(g) ? lastMajor(g) : g.updates[0];
+  const anyNew = g.updates.some(isNew);
+  if (!u) return `<div class="lab" data-g="${g.id}">${verdict(g)}<span class="age">${g.source === 'todo' ? 'nog niet gekoppeld' : '—'}</span></div>`;
+  return `<div class="lab" data-g="${g.id}">${verdict(g)}<b title="${esc(u.title)}">${esc(u.title)}</b><span class="age">${ago(u.date)}${anyNew ? '<span class="new-dot" title="nieuw sinds je vorige bezoek"></span>' : ''}</span></div>`;
+}
+function entry(u, g) {
+  const src = g.source === 'steam' ? 'Steam' : 'bron';
+  return `<li><a class="e" href="${esc(u.url)}" target="_blank" rel="noopener">
+    <span class="go">${src} ↗</span>
+    <div class="d">${fmt(u.date)} · ${ago(u.date)}${isNew(u) ? '<span class="new-dot"></span>' : ''}</div>
+    <div class="t">${esc(u.title)}</div>
+    ${u.summary ? `<p>${esc(u.summary)}</p>` : ''}
+    <div class="why">waarom ${u.kind === 'major' ? 'nieuwe content' : 'klein'}: ${esc(u.why)}</div></a>
+    ${u.appUrl ? `<a class="app" href="${esc(u.appUrl)}">open in Steam-app</a>` : ''}</li>`;
+}
+const LIMIT = { major: 6, minor: 8 };
+const shown = {};
+function column(g, kind, title) {
+  const all = g.updates.filter(u => u.kind === kind);
+  const key = g.id + kind, n = shown[key] || LIMIT[kind];
+  return `<div><h3>${title}</h3><ul class="list ${kind === 'minor' ? 'min' : ''}">${all.slice(0, n).map(u => entry(u, g)).join('') || `<li class="empty">${kind === 'major' ? 'Geen content-updates in het afgelopen jaar.' : 'Geen kleine updates.'}</li>`}</ul>
+    ${all.length > n ? `<button class="more" data-more="${key}">Toon ${all.length - n} oudere</button>` : ''}</div>`;
+}
+function drawer() {
+  const g = games.find(x => x.id === sel);
+  if (!g) return '';
+  const body = g.source === 'todo'
+    ? `<p class="empty">Voor ${esc(g.name)} is nog geen automatische bron gekoppeld. ${g.link ? `<a href="${esc(g.link)}" target="_blank" rel="noopener">Bekijk het nieuws zelf ↗</a>` : ''}</p>`
+    : `<div class="cols">${column(g, 'major', 'Nieuwe content')}${column(g, 'minor', 'Kleine updates & fixes')}</div>`;
+  return `<section class="drawer"><h2>${esc(g.name)} ${verdict(g)}</h2>${g.error ? `<div class="err">Laatste ophaalpoging mislukt (${esc(g.error)}); oudere gegevens getoond.</div>` : ''}${body}</section>`;
+}
+function render() {
+  const h = games.filter(hot).length, withData = games.filter(g => g.updates.length).length;
+  document.getElementById('sub').textContent = `${games.length} spellen gevolgd`;
+  document.getElementById('sum').innerHTML =
+    `<span><b>${h}</b> met nieuwe content</span><span><b class="q">${withData - h}</b> alleen kleine updates</span>` +
+    (D.generated ? `<span>bijgewerkt ${ago(D.generated)} (${new Date(D.generated).toLocaleString('nl-NL', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })})</span>` : '<span>nog geen gegevens opgehaald</span>');
+  document.getElementById('shelf').innerHTML = games.map(g =>
+    `<div class="item ${hot(g) ? 'hot' : 'quiet'} ${g.id === sel ? 'sel' : ''}" data-g="${g.id}">${cover(g)}</div>`).join('');
+  document.getElementById('labels').innerHTML = games.map(label).join('');
+  document.getElementById('drawer').innerHTML = drawer();
+}
+document.addEventListener('click', e => {
+  const m = e.target.closest('[data-more]');
+  if (m) { shown[m.dataset.more] = 999; render(); return; }
+  const g = e.target.closest('[data-g]');
+  if (g) { sel = g.dataset.g; render(); }
+});
+render();
+</script>
+</body>
+</html>
