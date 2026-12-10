@@ -28,8 +28,8 @@ async function steam(game) {
       kind: c.kind,          // major | minor | news
       why: c.why,
       summary: summarize(n.contents),
-      url: `https://store.steampowered.com/news/app/${appid}/view/${n.gid}`,
-      appUrl: `steam://openurl/https://store.steampowered.com/news/app/${appid}/view/${n.gid}`,
+      url: `https://steamcommunity.com/games/${appid}/announcements/detail/${n.gid}`,
+      appUrl: `steam://openurl/https://steamcommunity.com/games/${appid}/announcements/detail/${n.gid}`,
     };
   });
 }
