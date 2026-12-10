@@ -11,9 +11,10 @@
 - Geen meldingen; "nieuw sinds laatste bezoek" via localStorage.
 
 ## Waar staat wat
-- App: `index.html` (laadt `data/updates.js` → `window.PATCH_DATA`); sortering/oordeel `hot()` (major ≤14 d), lade `drawer()`/`column()`, "nieuw sinds bezoek" localStorage `pr_lastVisit`.
+- App: `index.html` (laadt `data/updates.js` → `window.PATCH_DATA`); sortering/oordeel `hot()` (major ≤14 d), "nieuw sinds bezoek" localStorage `pr_lastVisit`.
+- Lade `drawer()`: `hero()` (laatste major groot) + `contentCol()` (>90 d achter "Ouder") + `fixesCol()` (fixes per major; alleen "Sinds …" open); compacte regel `entry()` (▸ = samenvatting, waarom = tooltip, ⧉ = Steam-app); `OLD`=30 d grijs, `HIDE`=90 d.
 - Spellen + bronnen: `games.json` (type steam/appid of todo/link).
-- Ophalen: `fetch/fetch.mjs` (`steam()`, hoesjes `steamCovers()` via IStoreBrowseService), schrijft `data/updates.json` + `.js`. Bij fout: oude data houden.
+- Ophalen: `fetch/fetch.mjs` (`steam()`, hoesjes `steamCovers()` via IStoreBrowseService, `mergeDupes()` aankondiging+patch notes ≤2 d → één item met `also`, `shortTitle()` → `short`), schrijft `data/updates.json` + `.js`. Bij fout: oude data houden.
 - Major/minor/news-regels: `fetch/classify.mjs` (EVENT → minor, NEWS → weg, MAJOR, versie x.0.0, MINOR); `why` = reden, staat in UI.
 - Action: `.github/workflows/update.yml` (elke 3 u + bij push games.json/fetch).
 - Stijlkeuze: `design/index.html` (opties A plank, B ticker+tijdlijn, C mix, D feed; voorbeelddata in `GAMES`)
@@ -22,6 +23,7 @@
 - v0 lokaal werkend (2026-12-11): Steam (Helldivers 2, Forza Horizon 6) met echte data + hoesjes. GTA 6 en Mario Kart World: bron nog `todo`. Nog geen GitHub-repo.
 
 ## Beslissingen
+- Lade (2026-12-11, "te veel info"): grote kaart laatste content, compacte regels, fixes gegroepeerd per content-update, oud grijs/ingeklapt.
 - Stijl = design-optie P1 "Op volgorde + duidelijk label": plank met hoesjes gesorteerd (nieuwe content eerst), telling bovenaan, vast label per hoesje (oordeel · titel · dagen), patch notes in 2 kolommen Nieuwe content | Fixes. A/B/C/D en twee-planken/chips afgewezen (A te onoverzichtelijk).
 - Elke update klikbaar → origineel artikel in nieuw tabblad (Steam-nieuwspagina, evt. extra steam://-knop; Rockstar Newswire; Nintendo versiegeschiedenis = één pagina voor alle versies).
 - Action + Pages i.p.v. lokaal script: werkt op pc én telefoon zonder iets te starten; file:// kan bronnen niet ophalen (CORS).

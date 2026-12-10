@@ -48,21 +48,42 @@ header{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;padding:24px 40
 .cols{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:6px}
 .cols h3{margin:6px 0 2px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:600}
 .list{list-style:none;margin:0;padding:0}
-.list li{border-top:1px solid #232838}
-.list a.e{display:block;text-decoration:none;padding:10px 10px;margin:0 -10px;border-radius:8px;position:relative;transition:background .15s}
-.list a.e:hover{background:#1f2331}
-.list .d{color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums}
-.list .t{font-weight:650;padding-right:70px}
-.list a.e:hover .t{text-decoration:underline;text-decoration-color:rgba(255,176,32,.6);text-underline-offset:3px}
-.list p{margin:4px 0 0;color:#b6bdcd;font-size:13.5px}
-.list.min p{font-size:12.5px}
-.list .go{position:absolute;right:10px;top:10px;font-size:11px;color:var(--dim)}
-.list a.e:hover .go{color:var(--major)}
-.list .why{font-size:11px;color:#6f7790;margin-top:3px}
-.list .app{font-size:11.5px;color:#9aa3b8;display:inline-block;margin:0 0 8px;text-decoration:none;border:1px solid #333a4c;border-radius:6px;padding:1px 7px}
-.list .app:hover{border-color:var(--major);color:var(--major)}
+.list li{border-top:1px solid #232838;padding:7px 0}
+.row{display:flex;align-items:baseline;gap:8px}
+.tg{background:none;border:0;color:var(--dim);cursor:pointer;font-size:12px;padding:0 2px;width:16px;flex:none;transition:transform .15s}
+.tg:hover{color:var(--major)}
+li.open .tg{transform:rotate(90deg)}
+.tg.no{visibility:hidden}
+.list a.t{flex:1;font-weight:600;text-decoration:none;min-width:0}
+.list a.t:hover{text-decoration:underline;text-decoration-color:rgba(255,176,32,.6);text-underline-offset:3px}
+.list .d{color:var(--dim);font-size:12px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.app{font-size:12px;color:#7d859b;text-decoration:none;flex:none}
+.app:hover{color:var(--major)}
+.list p{display:none;margin:5px 0 2px 24px;color:#b6bdcd;font-size:13px}
+.list li.open p{display:block}
+.list li.old{opacity:.5}
+.list li.old:hover{opacity:.85}
+.hero{display:block;text-decoration:none;background:linear-gradient(135deg,rgba(255,176,32,.13),rgba(255,176,32,.03));border:1px solid rgba(255,176,32,.35);border-radius:12px;padding:14px 16px;margin:6px 0 18px}
+.hero.old{filter:saturate(.3);opacity:.75}
+.hero .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--major);font-weight:700}
+.hero .k span{color:var(--dim);font-weight:500;letter-spacing:.02em;text-transform:none;margin-left:8px}
+.hero h4{margin:4px 0 6px;font-size:19px;line-height:1.25}
+.hero h4 a{text-decoration:none}
+.hero h4 a:hover{text-decoration:underline;text-decoration-color:var(--major);text-underline-offset:3px}
+.hero p{margin:0 0 8px;color:#c4cad8;font-size:14px}
+.hero .links{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px}
+.hero .links a{color:#aab2c6;text-decoration:none}
+.hero .links a:hover{color:var(--major)}
+.grp{margin-top:4px}
+.grp>summary{cursor:pointer;list-style:none;font-size:13px;color:#aab2c6;padding:7px 0;border-top:1px solid #232838}
+.grp>summary::-webkit-details-marker{display:none}
+.grp>summary::before{content:'▸';display:inline-block;width:16px;color:var(--dim);transition:transform .15s}
+.grp[open]>summary::before{transform:rotate(90deg)}
+.grp>summary:hover{color:var(--ink)}
+.grp>summary b{color:var(--ink);font-weight:600}
+.grp.old>summary{opacity:.6}
+.grp .list{margin-left:16px}
 .empty{color:var(--dim);font-size:13.5px;padding:10px 0}
-.more{background:none;border:1px solid #333a4c;color:#aab2c6;border-radius:8px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer;margin-top:8px}
 footer{padding:0 40px 30px;color:#5d6478;font-size:12px}
 @media (max-width:700px){
   header,.sum{padding-left:18px;padding-right:18px}
@@ -119,32 +140,60 @@ function label(g) {
   const u = hot(g) ? lastMajor(g) : g.updates[0];
   const anyNew = g.updates.some(isNew);
   if (!u) return `<div class="lab" data-g="${g.id}">${verdict(g)}<span class="age">${g.source === 'todo' ? 'nog niet gekoppeld' : '—'}</span></div>`;
-  return `<div class="lab" data-g="${g.id}">${verdict(g)}<b title="${esc(u.title)}">${esc(u.title)}</b><span class="age">${ago(u.date)}${anyNew ? '<span class="new-dot" title="nieuw sinds je vorige bezoek"></span>' : ''}</span></div>`;
+  return `<div class="lab" data-g="${g.id}">${verdict(g)}<b title="${esc(u.title)}">${esc(u.short || u.title)}</b><span class="age">${ago(u.date)}${anyNew ? '<span class="new-dot" title="nieuw sinds je vorige bezoek"></span>' : ''}</span></div>`;
 }
+const OLD = 30, HIDE = 90;   // dagen: grijs / ingeklapt
+const src = g => g.source === 'steam' ? 'Steam' : 'de bron';
 function entry(u, g) {
-  const src = g.source === 'steam' ? 'Steam' : 'bron';
-  return `<li><a class="e" href="${esc(u.url)}" target="_blank" rel="noopener">
-    <span class="go">${src} ↗</span>
-    <div class="d">${fmt(u.date)} · ${ago(u.date)}${isNew(u) ? '<span class="new-dot"></span>' : ''}</div>
-    <div class="t">${esc(u.title)}</div>
-    ${u.summary ? `<p>${esc(u.summary)}</p>` : ''}
-    <div class="why">waarom ${u.kind === 'major' ? 'nieuwe content' : 'klein'}: ${esc(u.why)}</div></a>
-    ${u.appUrl ? `<a class="app" href="${esc(u.appUrl)}">open in Steam-app</a>` : ''}</li>`;
+  const why = `${u.kind === 'major' ? 'nieuwe content' : 'klein'}: ${u.why}`;
+  return `<li class="${days(u.date) > OLD ? 'old' : ''}"><div class="row">
+    <button class="tg ${u.summary ? '' : 'no'}" title="samenvatting">▸</button>
+    <a class="t" href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title)} — waarom ${esc(why)}">${esc(u.short || u.title)}</a>
+    ${isNew(u) ? '<span class="new-dot" title="nieuw sinds je vorige bezoek"></span>' : ''}
+    <span class="d" title="${ago(u.date)}">${fmt(u.date)}</span>
+    ${u.appUrl ? `<a class="app" href="${esc(u.appUrl)}" title="open in Steam-app">⧉</a>` : ''}</div>
+    ${u.summary ? `<p>${esc(u.summary)}</p>` : ''}</li>`;
 }
-const LIMIT = { major: 6, minor: 8 };
-const shown = {};
-function column(g, kind, title) {
-  const all = g.updates.filter(u => u.kind === kind);
-  const key = g.id + kind, n = shown[key] || LIMIT[kind];
-  return `<div><h3>${title}</h3><ul class="list ${kind === 'minor' ? 'min' : ''}">${all.slice(0, n).map(u => entry(u, g)).join('') || `<li class="empty">${kind === 'major' ? 'Geen content-updates in het afgelopen jaar.' : 'Geen kleine updates.'}</li>`}</ul>
-    ${all.length > n ? `<button class="more" data-more="${key}">Toon ${all.length - n} oudere</button>` : ''}</div>`;
+const list = (us, g) => `<ul class="list">${us.map(u => entry(u, g)).join('')}</ul>`;
+const fold = (label, us, g, cls = '') => us.length ? `<details class="grp ${cls}"><summary>${label}</summary>${list(us, g)}</details>` : '';
+function hero(u, g) {
+  const also = (u.also || []).map(a => `<a href="${esc(a.url)}" target="_blank" rel="noopener">📄 ${esc(a.title)}</a>`).join('');
+  return `<div class="hero ${days(u.date) > OLD ? 'old' : ''}">
+    <div class="k">Laatste content-update<span>${fmt(u.date)} · ${ago(u.date)}${isNew(u) ? '<span class="new-dot"></span>' : ''}</span></div>
+    <h4><a href="${esc(u.url)}" target="_blank" rel="noopener" title="${esc(u.title)} — waarom nieuwe content: ${esc(u.why)}">${esc(u.short || u.title)}</a></h4>
+    ${u.summary ? `<p>${esc(u.summary)}</p>` : ''}
+    <div class="links"><a href="${esc(u.url)}" target="_blank" rel="noopener">Lees op ${src(g)} ↗</a>${also}${u.appUrl ? `<a href="${esc(u.appUrl)}">⧉ Steam-app</a>` : ''}</div></div>`;
+}
+// Nieuwe content: alles behalve de bovenste kaart; >90 d achter "Ouder (n)"
+function contentCol(majors, g) {
+  const rest = majors.slice(1), recent = rest.filter(u => days(u.date) <= HIDE), older = rest.filter(u => days(u.date) > HIDE);
+  return `<div><h3>Eerdere content</h3>${recent.length ? list(recent, g) : `<p class="empty">${older.length ? 'Niets in de laatste 3 maanden.' : 'Geen eerdere content-updates.'}</p>`}
+    ${fold(`Ouder (${older.length})`, older, g, 'old')}</div>`;
+}
+// Fixes gegroepeerd per content-update: alleen "sinds laatste major" open
+function fixesCol(majors, g) {
+  const fixes = g.updates.filter(u => u.kind === 'minor');
+  if (!fixes.length) return `<div><h3>Fixes</h3><p class="empty">Geen kleine updates.</p></div>`;
+  const groups = majors.map((m, i) => ({ m, us: fixes.filter(f => f.date >= m.date && (!majors[i - 1] || f.date < majors[i - 1].date)) }));
+  const before = majors.length ? fixes.filter(f => f.date < majors[majors.length - 1].date) : fixes;
+  const n = c => `${c} fix${c === 1 ? '' : 'es'}`;
+  let html = '';
+  if (majors.length) {
+    const [first, ...rest] = groups;
+    html = `<details class="grp" open><summary>Sinds <b>${esc(first.m.short || first.m.title)}</b>: ${n(first.us.length)}</summary>${list(first.us, g)}</details>`
+      + rest.filter(x => x.us.length).map(x => fold(`Na <b>${esc(x.m.short || x.m.title)}</b> (${fmt(x.m.date)}): ${n(x.us.length)}`, x.us, g, days(x.m.date) > OLD ? 'old' : '')).join('')
+      + fold(`Eerder: ${n(before.length)}`, before, g, 'old');
+  } else html = fold(`Alle fixes: ${n(fixes.length)}`, fixes, g);
+  return `<div><h3>Fixes</h3>${html}</div>`;
 }
 function drawer() {
   const g = games.find(x => x.id === sel);
   if (!g) return '';
   const body = g.source === 'todo'
     ? `<p class="empty">Voor ${esc(g.name)} is nog geen automatische bron gekoppeld. ${g.link ? `<a href="${esc(g.link)}" target="_blank" rel="noopener">Bekijk het nieuws zelf ↗</a>` : ''}</p>`
-    : `<div class="cols">${column(g, 'major', 'Nieuwe content')}${column(g, 'minor', 'Kleine updates & fixes')}</div>`;
+    : (() => { const majors = g.updates.filter(u => u.kind === 'major');
+        return (majors[0] ? hero(majors[0], g) : '<p class="empty">Geen content-updates in het afgelopen jaar.</p>')
+          + `<div class="cols">${contentCol(majors, g)}${fixesCol(majors, g)}</div>`; })();
   return `<section class="drawer"><h2>${esc(g.name)} ${verdict(g)}</h2>${g.error ? `<div class="err">Laatste ophaalpoging mislukt (${esc(g.error)}); oudere gegevens getoond.</div>` : ''}${body}</section>`;
 }
 function render() {
@@ -159,8 +208,9 @@ function render() {
   document.getElementById('drawer').innerHTML = drawer();
 }
 document.addEventListener('click', e => {
-  const m = e.target.closest('[data-more]');
-  if (m) { shown[m.dataset.more] = 999; render(); return; }
+  const t = e.target.closest('.tg');
+  if (t) { t.closest('li').classList.toggle('open'); return; }
+  if (e.target.closest('.drawer')) return;
   const g = e.target.closest('[data-g]');
   if (g) { sel = g.dataset.g; render(); }
 });

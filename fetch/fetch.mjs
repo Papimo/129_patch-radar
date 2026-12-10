@@ -36,6 +36,51 @@ async function steam(game) {
 
 const SOURCES = { steam, todo: async () => [] };
 
+// ---- Korte titel (onder hoesjes): spelnaam, ™ en ruis weg ----
+const MONTH = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
+const DATE_TAIL = new RegExp(`[\\s,:–-]*(?:on\\s+)?(?:${MONTH}\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?|\\d{1,2}(?:st|nd|rd|th)?\\s+${MONTH}(?:\\s+\\d{4})?)\\s*$`, 'i');
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function shortTitle(title, name) {
+  let s = title.replace(/[™®©]/g, '').replace(/\s+/g, ' ').trim();
+  const v = s.match(/^(.+?):\s*\d+\.0\.0$/);           // "X: 8.0.0" → "X"
+  if (v) return v[1];
+  if (/^.+:\s*\d+\.\d+\.\d+$/.test(s)) return s;       // "X: 8.0.1" laten staan
+  const n = reEsc(name).replace(/\\ /g, '\\s*');
+  s = s.replace(new RegExp(`\\b(?:in|for|to)\\s+${n}(?:['’]s)?\\b`, 'gi'), '')
+       .replace(new RegExp(`\\b${n}(?:['’]s)?\\b:?`, 'gi'), '')
+       .replace(/\b(?:patch notes|update out now|out now|major update)\b/gi, '')
+       .replace(DATE_TAIL, '')
+       .replace(/^[\s:–\-x]+(?=\S)/i, m => /x\s/i.test(m) || /^[\s:–-]+$/.test(m) ? '' : m)
+       .replace(/^(?:releases|presents|introduces|announces)\s+/i, '')
+       .replace(/[\s!:,–-]+$/, '').replace(/\s+(?:arrives|is here|is live|launches)$/i, '').replace(/\s+/g, ' ').trim();
+  return s.length >= 3 ? s[0].toUpperCase() + s.slice(1) : title.replace(/[™®©]/g, '').trim();
+}
+
+// ---- Dubbele posts samenvoegen (aankondiging + patch notes van dezelfde content-update) ----
+const STOP = new Set('the a an and of in on for to with your this new now out update major patch notes all is are from at by'.split(' '));
+const PATCHY = /\d+\.\d+\.\d+|patch notes|^series \d+ (?:update|patch)/i;
+const words = (t, name) => new Set(t.toLowerCase().replace(/[™®©’']/g, '').split(/[^a-z0-9]+/)
+  .filter(w => w.length > 2 && !STOP.has(w) && !name.toLowerCase().split(/\s+/).includes(w)));
+function mergeDupes(list, name) {
+  const out = [];
+  for (const u of list) {                                   // list = nieuwste eerst
+    const m = u.kind === 'major' && out.find(o => o.kind === 'major' && Math.abs(Date.parse(o.date) - Date.parse(u.date)) <= 2 * 864e5 && (() => {
+      const a = PATCHY.test(o.title), b = PATCHY.test(u.title);
+      if (a !== b) return true;                             // één patch notes + één aankondiging
+      const wa = words(o.title, name); let n = 0;
+      for (const w of words(u.title, name)) if (wa.has(w)) n++;
+      return n >= 2;
+    })());
+    if (!m) { out.push({ ...u, short: shortTitle(u.title, name) }); continue; }
+    // aankondiging = hoofdbericht; patch notes als extra link; korte titel liefst uit "X: 8.0.0"
+    const [ann, pat] = PATCHY.test(m.title) && !PATCHY.test(u.title) ? [u, m] : [m, u];
+    const v = [m, u].map(x => x.title.replace(/[™®©]/g, '').match(/^(.+?):\s*\d+\.0\.0$/)).find(Boolean);
+    Object.assign(m, { ...ann, short: v ? v[1] : shortTitle(ann.title, name),
+      also: [...(m.also || []), { title: pat.title, url: pat.url, date: pat.date }] });
+  }
+  return out;
+}
+
 // Staande hoesjes (library_capsule) via Steam's store-API; nieuwe spellen hebben een hash in het pad.
 async function steamCovers(appids) {
   if (!appids.length) return {};
@@ -66,6 +111,7 @@ for (const g of games) {
     entry.updates = (await SOURCES[g.source.type](g))
       .filter(u => u.kind !== 'news' && Date.parse(u.date) >= cutoff)
       .sort((a, b) => b.date.localeCompare(a.date));
+    entry.updates = mergeDupes(entry.updates, g.name);
   } catch (e) {
     entry.error = String(e.message || e);
     // bij een storing de vorige gegevens houden
