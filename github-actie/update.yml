@@ -1,0 +1,33 @@
+name: Updates ophalen
+on:
+  schedule:
+    # 08:00 en 16:00 Nederlandse tijd; cron is UTC, dus zomer- én wintertijd plannen, stap "tijd" laat de verkeerde vallen
+    - cron: "0 6,7,14,15 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["games.json", "fetch/**"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: tijd
+        id: tijd
+        run: |
+          h=$(TZ=Europe/Amsterdam date +%H)
+          if [ "${{ github.event_name }}" != "schedule" ] || [ "$h" = "08" ] || [ "$h" = "16" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "niet nu ($h uur NL)"; fi
+      - uses: actions/checkout@v4
+        if: steps.tijd.outputs.go
+      - uses: actions/setup-node@v4
+        if: steps.tijd.outputs.go
+        with: { node-version: 24 }
+      - run: node fetch/fetch.mjs
+        if: steps.tijd.outputs.go
+      - name: Opslaan als er iets veranderd is
+        if: steps.tijd.outputs.go
+        run: |
+          git add data
+          if git diff --cached --quiet -- data/updates.json; then echo "geen wijziging"; exit 0; fi
+          git -c user.name=Claude -c user.email=noreply@anthropic.com commit -m "Updates bijgewerkt"
+          git push
