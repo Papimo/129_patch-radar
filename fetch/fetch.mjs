@@ -68,7 +68,7 @@ const SOURCES = { steam, nintendo, todo: async () => [] };
 
 // ---- Korte titel (onder hoesjes): spelnaam, ™ en ruis weg ----
 const MONTH = '(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:tember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
-const DATE_TAIL = new RegExp(`[\\s,:–-]*(?:on\\s+)?(?:${MONTH}\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?|\\d{1,2}(?:st|nd|rd|th)?\\s+${MONTH}(?:\\s+\\d{4})?)\\s*$`, 'i');
+const DATE_TAIL = new RegExp(`[\\s,:|–-]*(?:on\\s+)?(?:${MONTH}\\s+\\d{1,2}(?:st|nd|rd|th)?(?:,?\\s*\\d{4})?|\\d{1,2}(?:st|nd|rd|th)?\\s+${MONTH}(?:\\s+\\d{4})?)\\s*$`, 'i');
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function shortTitle(title, name) {
   let s = title.replace(/[™®©]/g, '').replace(/\s+/g, ' ').trim();
@@ -82,7 +82,7 @@ function shortTitle(title, name) {
        .replace(DATE_TAIL, '')
        .replace(/^[\s:–\-x]+(?=\S)/i, m => /x\s/i.test(m) || /^[\s:–-]+$/.test(m) ? '' : m)
        .replace(/^(?:releases|presents|introduces|announces)\s+/i, '')
-       .replace(/[\s!:,–-]+$/, '').replace(/\s+(?:arrives|is here|is live|launches)$/i, '').replace(/\s+/g, ' ').trim();
+       .replace(/[\s!:,–-]+$/, '').replace(/\s+(?:arrives|is here|is live|launches|is)$/i, '').replace(/\s+/g, ' ').trim();
   return s.length >= 3 ? s[0].toUpperCase() + s.slice(1) : title.replace(/[™®©]/g, '').trim();
 }
 

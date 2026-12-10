@@ -6,6 +6,7 @@ const MAJOR = [
   /\bnew\b.{0,30}\b(types?|maps?|modes?|missions?|tracks?|cars?|weapons?|planets?|biomes?|enemies)\b/i,
   /\bnew (maps?|modes?|missions?|tracks?|cars?|vehicles?|weapons?|characters?|planets?|biomes?|enemies|faction|area|region|story)\b/i,
   /\b(out now|available now|launches|is live)\b/i,
+  /\b(january|february|march|april|may|june|july|august|september|october|november|december) update\b/i,
 ];
 const MINOR = [
   /\bhot ?fix\b/i, /\bpatch\b/i, /\bfix(es|ed)?\b/i, /\bbug\b/i, /\bstability\b/i, /\bmaintenance\b/i,

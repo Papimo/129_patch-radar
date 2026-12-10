@@ -1,5 +1,5 @@
 window.PATCH_DATA = {
- "generated": "2026-12-10T23:45:09.572Z",
+ "generated": "2026-12-10T23:48:02.886Z",
  "games": [
   {
    "id": "hd2",
@@ -601,6 +601,1083 @@ window.PATCH_DATA = {
      "short": "Versie 1.4.1"
     }
    ],
+   "error": ""
+  },
+  {
+   "id": "s1203620",
+   "name": "Enshrouded",
+   "platform": "Steam",
+   "color": "#7ee081",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/0f641453e3418029205a49c1960e5ae5cb1ce382/library_capsule_2x.jpg?t=1796120795",
+   "source": "steam",
+   "link": "",
+   "updates": [
+    {
+     "id": "steam-1851729137109767",
+     "date": "2026-12-09T10:13:44.000Z",
+     "title": "Changelog for Hotfix #8: v1.0.2.4",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix 1.0.2.4 Version is: 1321983 Changelog Reduced cases where pets blocked the path of players in the base. There are still some remaining issues that will be addressed in a future update, such as when pets are standing…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1851729137109767",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1851729137109767",
+     "short": "Changelog for Hotfix #8: v1.0.2.4"
+    },
+    {
+     "id": "steam-1851095567572347",
+     "date": "2026-12-03T10:11:21.000Z",
+     "title": "Changelog for Hotfix #7: v1.0.2.3",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix 1.0.2.3 Version is: 1317040 Changelog Fixed a crash that could occur when 16 players played together. Fixed a crash when typing into the signpost prop while using a controller. Fixed an issue when using “\\\\” as part…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1851095567572347",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1851095567572347",
+     "short": "Changelog for Hotfix #7: v1.0.2.3"
+    },
+    {
+     "id": "steam-1850460853004331",
+     "date": "2026-12-01T17:23:28.000Z",
+     "title": "Changelog for Hotfix #6: v1.0.2.2",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix 1.0.2.2 Version is: 1313305 (unchanged) This is a client-only fix that doesn’t require a server update. Changelog Fixed an error in Simplified Chinese and Traditional Chinese that caused crashes when displaying time…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1850460853004331",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1850460853004331",
+     "short": "Changelog for Hotfix #6: v1.0.2.2"
+    },
+    {
+     "id": "steam-1850460853002786",
+     "date": "2026-12-01T10:10:35.000Z",
+     "title": "Changelog for Patch #2",
+     "kind": "major",
+     "why": "lange notes, 39× nieuw/toegevoegd",
+     "summary": "Changelog for Patch #2, aka Patch 1.0.2.0 Version is: 1313305 Highlights Adventure Sharing receives an important update! Just looking at other players' beautiful constructions is already great. But wouldn’t it be even more amazing if it…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1850460853002786",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1850460853002786",
+     "short": "Changelog for Patch #2"
+    },
+    {
+     "id": "steam-1848557880479376",
+     "date": "2026-11-04T14:30:26.000Z",
+     "title": "Changelog for Hotfix #5: v1.0.1.2",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #5 1.0.1.2 Version is: 1287369 Changelog Recipes that are pinned stay pinned. It wasn't a big thing but it annoyed a lot of people. Thank you for the (numerous!) messages letting us know! Fixed a rare water crash.…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1848557880479376",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1848557880479376",
+     "short": "Changelog for Hotfix #5: v1.0.1.2"
+    },
+    {
+     "id": "steam-1847920302252062",
+     "date": "2026-11-03T13:52:13.000Z",
+     "title": "Changelog for Hotfix #4: v1.0.1.1",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #4 v1.0.1.1 Version is: 1285601 Changelog Fixed an issue that was introduced in patch 1.0.1 that caused the voice-over to play quieter than intended. Fixed an issue that caused the sound effects for picking up loot…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1847920302252062",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1847920302252062",
+     "short": "Changelog for Hotfix #4: v1.0.1.1"
+    },
+    {
+     "id": "steam-1847920302247671",
+     "date": "2026-11-02T10:35:47.000Z",
+     "title": "Changelog for Patch #1",
+     "kind": "major",
+     "why": "lange notes, 12× nieuw/toegevoegd",
+     "summary": "Changelog for Patch #1, aka Patch 1.0.1.0 Version is: 1283531 Changelog Bosses now stay engaged in combat longer after having been attacked and even when players are far away. Previously, ranged fights against bosses such as the Fell…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1847920302247671",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1847920302247671",
+     "short": "Changelog for Patch #1"
+    },
+    {
+     "id": "steam-1847286114028297",
+     "date": "2026-10-21T10:07:19.000Z",
+     "title": "Changelog for Hotfix 1.0.0.3",
+     "kind": "major",
+     "why": "versie 1.0.0",
+     "summary": "Changelog for Hotfix 1.0.0.3 Version is: 1273043 Changelog Some users who were missing Early Access rewards now correctly have them redeemable in the game’s pause menu. Fixed several crashes connected to the water simulation. Fixed…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1847286114028297",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1847286114028297",
+     "short": "Changelog for Hotfix 1.0.0.3"
+    },
+    {
+     "id": "steam-1846651706678083",
+     "date": "2026-10-15T15:06:22.000Z",
+     "title": "Enshrouded 1.0 is LIVE! Check out our Highlights video!",
+     "kind": "major",
+     "why": "titel: \"is LIVE\"",
+     "summary": "Greetings Flameborn! So obviously we released the changelog yesterday , but we've also made the traditional Highlights video for those of you who only believe it when you see it! Please take a look: …",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1846651706678083",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1846651706678083",
+     "short": "1.0 is LIVE! Check out our Highlights video",
+     "also": [
+      {
+       "title": "Changelog for Hotfix 1.0.0.1",
+       "url": "https://steamcommunity.com/games/1203620/announcements/detail/1846651706679038",
+       "date": "2026-10-15T19:18:36.000Z"
+      },
+      {
+       "title": "Changelog for Hotfix 1.0.0.2",
+       "url": "https://steamcommunity.com/games/1203620/announcements/detail/1846651706681725",
+       "date": "2026-10-16T14:39:07.000Z"
+      }
+     ]
+    },
+    {
+     "id": "steam-1846651706674432",
+     "date": "2026-10-14T14:21:08.000Z",
+     "title": "Release trailer, changelog... everything you need to wait for tomorrow!",
+     "kind": "major",
+     "why": "94× \"new\" in tekst",
+     "summary": "Greetings, Flameborn! We'll keep this brief: Enshrouded releases tomorrow! We'll help you wait for the last day or so with an early release of our release trailer, as well as our complete changelog! Check out our sweet trailer:…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1846651706674432",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1846651706674432",
+     "short": "Release trailer, changelog... everything you need to wait for tomorrow"
+    },
+    {
+     "id": "steam-1846018067944652",
+     "date": "2026-10-13T16:23:50.000Z",
+     "title": "Enshrouded Launch FAQ: Early Access reward, world",
+     "kind": "minor",
+     "why": "event: \"reward\"",
+     "summary": "Greetings Flameborn! The finish line is in sight for us and there's a rush of activity from new and returning players, so we've put together this little FAQ for you! When will 1.0 be available? A picture is worth a thousand words, so…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1846018067944652",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1846018067944652",
+     "short": "Launch FAQ: Early Access reward, world"
+    },
+    {
+     "id": "steam-1844751498218792",
+     "date": "2026-09-23T15:31:23.000Z",
+     "title": "1.0 Combat: changes and additions",
+     "kind": "major",
+     "why": "versie 1.0",
+     "summary": "Greetings Flameborn! Let’s cut right to the chase: mages in Enshrouded could do with a little bit of love. When we shipped combat changes in our last update, it was knowing we’d come back for mages at a later point. And the future is…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1844751498218792",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1844751498218792",
+     "short": "1.0 Combat: changes and additions"
+    },
+    {
+     "id": "steam-1842212951300343",
+     "date": "2026-08-27T15:07:47.000Z",
+     "title": "We're still cooking for 1.0. Here's some news you may have missed!",
+     "kind": "major",
+     "why": "versie 1.0",
+     "summary": "Hi Flameborn! Our October 15th release date is almost close enough to touch, being a little over 6 weeks away, so we've started sharing some of the changes we're making to Enshrouded. For now, we're focusing on existing stuff , and how…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1842212951300343",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1842212951300343",
+     "short": "We're still cooking for 1.0. Here's some news you may have missed"
+    },
+    {
+     "id": "steam-1836506165560373",
+     "date": "2026-06-29T14:54:26.000Z",
+     "title": "Changelog for Hotfix #42 v.0.9.1.2",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #42 v.0.9.1.2 The revision of Hotfix #42 is 1076226 Changelog: Updated links for bug reports, feedback and community spaces for Chinese (Simplified and Traditional), Japanese and Korean. This should not lead to a…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1836506165560373",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1836506165560373",
+     "short": "Changelog for Hotfix #42 v.0.9.1.2"
+    },
+    {
+     "id": "steam-1836506165549241",
+     "date": "2026-06-25T13:04:28.000Z",
+     "title": "Enshrouded - 1.0 Release Date Reveal",
+     "kind": "major",
+     "why": "versie 1.0",
+     "summary": "Hey Flameborn! Today is a big day for us as we are finally able to reveal the release date for Enshrouded 1.0 ! No padding to the announcement, there's one video we want you to check out, here it is! …",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1836506165549241",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1836506165549241",
+     "short": "1.0 Release Date Reveal"
+    },
+    {
+     "id": "steam-1832065502821444",
+     "date": "2026-05-11T14:08:23.000Z",
+     "title": "Changelog for Hotfix #41 v.0.9.1.2",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #41 v.0.9.1.2 The revision of Hotfix #41 is 1024233 Changelog: Fixed a VFX issue that might lead to a crash Improved crash detection even more to help us diagnose and fix future issues. This affects a lot of VFX…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1832065502821444",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1832065502821444",
+     "short": "Changelog for Hotfix #41 v.0.9.1.2"
+    },
+    {
+     "id": "steam-1832065502808278",
+     "date": "2026-05-06T09:07:08.000Z",
+     "title": "Changelog for Hotfix #40 v.0.9.1.1",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #40 v.0.9.1.1 The revision of Hotfix #40 is 1018982 Changelog: The mining sync and got mining out of easily sync, which is now fixed. Sorry, we fixed the mining animation and mining sound breaking and getting out of…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1832065502808278",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1832065502808278",
+     "short": "Changelog for Hotfix #40 v.0.9.1.1"
+    },
+    {
+     "id": "steam-1831432155564970",
+     "date": "2026-04-29T12:18:59.000Z",
+     "title": "Changelog for Patch #14 v.0.9.1.1",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "Changelog for Patch #14 v.0.9.1.1 The revision of Patch #14 is 1013216 Added a fix for an endless world loading issue that has been reported by players. Fixed a potential crash connected to the NPC pathfinding. Fixed several randomly…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1831432155564970",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1831432155564970",
+     "short": "Changelog for Patch #14 v.0.9.1.1"
+    },
+    {
+     "id": "steam-1830797770233228",
+     "date": "2026-04-23T14:01:14.000Z",
+     "title": "Changelog for Hotfix #39 v.0.9.1.0",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #39 v.0.9.1.0 The revision of Hotfix #39 is 1004637 Fixed a rare issue with lost equipment items when updating to update 8. Previously, in very large collections of items, it could happen that some of the items…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1830797770233228",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1830797770233228",
+     "short": "Changelog for Hotfix #39 v.0.9.1.0"
+    },
+    {
+     "id": "steam-1830797770230725",
+     "date": "2026-04-22T13:42:56.000Z",
+     "title": "Changelog for Hotfix #38 v.0.9.1.0",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #38 v.0.9.1.0 The revision of Hotfix #38 is 1002673 Added internal support for better information collection for crashes. Fixed several randomly occurring crashes. Added a potential fix for black textures reported…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1830797770230725",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1830797770230725",
+     "short": "Changelog for Hotfix #38 v.0.9.1.0"
+    },
+    {
+     "id": "steam-1830163047268888",
+     "date": "2026-04-21T15:41:28.000Z",
+     "title": "Changelog for Hotfix #37 v.0.9.1.0",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "Changelog for Hotfix #37 v.0.9.1.0 The revision of Hotfix #37 is 999467 (no change) Fixed an issue that prevented dismissing an error message when trying to view a shared world while the server is unresponsive. Note: this hotfix updates…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1830163047268888",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1830163047268888",
+     "short": "Changelog for Hotfix #37 v.0.9.1.0"
+    },
+    {
+     "id": "steam-1830163047268427",
+     "date": "2026-04-21T12:54:52.000Z",
+     "title": "Enshrouded: Forging the Path is live!",
+     "kind": "major",
+     "why": "titel: \"is live\"",
+     "summary": "Greetings, Flameborn! We're back with Forging the Path, our brand new update, which includes the first version of Adventure Sharing, a new feature we're building for 1.0 that will enable players to share their creations with the world!…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1830163047268427",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1830163047268427",
+     "short": "Forging the Path"
+    },
+    {
+     "id": "steam-1827626365765275",
+     "date": "2026-03-24T10:02:43.000Z",
+     "title": "Changelog for Hotfix #36 v.0.9.0.4",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "The revision of Hotfix #36 is still 893400 Changelog Fixed an issue with Nvidia RTX50 series GPUs and using the driver version 595.79 causing graphical glitches in the terrain rendering. Please note: this is a client-only fix. Dedicated…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1827626365765275",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1827626365765275",
+     "short": "Changelog for Hotfix #36 v.0.9.0.4"
+    },
+    {
+     "id": "steam-1822556746167026",
+     "date": "2026-01-26T14:02:24.000Z",
+     "title": "Changelog for Hotfix #35 v.0.9.0.4",
+     "kind": "minor",
+     "why": "titel: \"Hotfix\"",
+     "summary": "The revision of Hotfix #35 is 893400 Changelog Fixed graphical glitches in cloth with physics simulation that caused flickering shapes. Fixed an issue that caused colorful dots at the horizon at night on AMD graphics cards. On top of…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1822556746167026",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1822556746167026",
+     "short": "Changelog for Hotfix #35 v.0.9.0.4"
+    },
+    {
+     "id": "steam-1822556746158575",
+     "date": "2026-01-22T10:30:29.000Z",
+     "title": "Changelog for Patch #13 v.0.9.0.4",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "The revision of Patch #13 is 890625 Hey Flameborn! Hopefully our very last patch for update 7 so we can carry on the work started for Update 8! This patch includes lots of small fixes, and notably, a fix for some DLSS settings turning…",
+     "url": "https://steamcommunity.com/games/1203620/announcements/detail/1822556746158575",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1203620/announcements/detail/1822556746158575",
+     "short": "Changelog for Patch #13 v.0.9.0.4"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "s1374490",
+   "name": "RuneScape: Dragonwilds",
+   "platform": "Steam",
+   "color": "#b48cff",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/ddbd1ec51f44a7d188478e00075ffb5ed2a190da/library_capsule_2x.jpg?t=1796724404",
+   "source": "steam",
+   "link": "",
+   "updates": [
+    {
+     "id": "steam-1851095567590738",
+     "date": "2026-12-08T10:32:06.000Z",
+     "title": "Eye on Ashenfall | 1.1 Update",
+     "kind": "major",
+     "why": "20× \"new\" in tekst",
+     "summary": "Level the new Prayer skill up to 99, visit Disgleiried and build your new Elven life with customisation options and the new Elven building kit! New Area: Disgleiried Inspired by the tranquil, majestic forests of Tirannwn, Disgleiried is…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1851095567590738",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1851095567590738",
+     "short": "Eye on Ashenfall | 1.1 Update"
+    },
+    {
+     "id": "steam-1851095567573686",
+     "date": "2026-12-03T16:00:33.000Z",
+     "title": "Eye on Ashenfall | Luminance",
+     "kind": "major",
+     "why": "21× \"new\" in tekst",
+     "summary": "Hello adventurers! Luminance is fast approaching, so we wanted to give you a bit of an overview of our Prelude update! We sat down with Mod Rook and Mod Pointy to talk about both Luminance, and Prayer. Here’s Mod Rook: Luminance We are…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1851095567573686",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1851095567573686",
+     "short": "Eye on Ashenfall | Luminance"
+    },
+    {
+     "id": "steam-1849827110428064",
+     "date": "2026-11-19T12:00:31.000Z",
+     "title": "Our 2027 Plans - Fixes and Stability",
+     "kind": "minor",
+     "why": "titel: \"Fixes\"",
+     "summary": "Hello adventurers! Since our 1.0 launch, your message has been very clear to us: we’re putting a lot of emphasis on content, consistently. Yet what you’re looking to us for is a stronger emphasis on Quality-of-Life improvements, bug…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1849827110428064",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1849827110428064",
+     "short": "Our 2027 Plans - Fixes and Stability"
+    },
+    {
+     "id": "steam-1849827110423742",
+     "date": "2026-11-18T11:10:56.000Z",
+     "title": "Eye on Ashenfall | 1.0.2.2 is now live!",
+     "kind": "minor",
+     "why": "titel: \"1.0.2\"",
+     "summary": "1.0.2.2 CL261625 - Dynamic-Ferret is now live! Dedicated Servers will need to be restarted to apply this fix. Here's what we've got: Fixes for an issue where Audio would fail. Fix for Armour of the Earth (Earth Magic passive defence…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1849827110423742",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1849827110423742",
+     "short": "Eye on Ashenfall | 1.0.2.2 is now live"
+    },
+    {
+     "id": "steam-1849192144183306",
+     "date": "2026-11-12T15:06:15.000Z",
+     "title": "1.0.2.1 is now live!",
+     "kind": "minor",
+     "why": "titel: \"1.0.2\"",
+     "summary": "CL260223 - Amazing-Emu is live. Dedicated Servers will need to be restarted to apply this hotfix. This update removes the Photo Mode option from the in-game settings menu which was causing UI errors for users. It’ll be reinstated in a…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1849192144183306",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1849192144183306",
+     "short": "1.0.2.1 is now live"
+    },
+    {
+     "id": "steam-1848664643358979",
+     "date": "2026-11-10T11:06:51.000Z",
+     "title": "Eye On Ashenfall | 1.0.2",
+     "kind": "major",
+     "why": "lange notes, 24× nieuw/toegevoegd",
+     "summary": "This briefing is for your eyes only, agent. We're back! Another month, another update. Let's talk about everything coming your way. A new quest, new activities, Earth Magic and... Penguins? Earth Magic Finally - the fourth element has…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1848664643358979",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1848664643358979",
+     "short": "Eye On Ashenfall | 1.0.2"
+    },
+    {
+     "id": "steam-1847286114035869",
+     "date": "2026-10-23T10:38:34.000Z",
+     "title": "1.0.1.2 is now live! | Eye on Ashenfall",
+     "kind": "minor",
+     "why": "titel: \"1.0.1\"",
+     "summary": "Hello adventurers! Here's what's in our latest patch. Dedicated Servers will need to be restarted to apply the hotfix. Fix for the Air Magic Staff Attack Combo's 4th hit not dealing damage or applying on-hit effects. Splitting stacks…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1847286114035869",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1847286114035869",
+     "short": "1.0.1.2 is now live! | Eye on Ashenfall"
+    },
+    {
+     "id": "steam-1846651706678658",
+     "date": "2026-10-15T17:01:53.000Z",
+     "title": "1.0.1 Known Issues",
+     "kind": "minor",
+     "why": "titel: \"1.0.1\"",
+     "summary": "Here's what's on our radar in regards to known issues. We're looking to deploy a hotfix as soon as possible to address the following: Users are unable to skip the \"Corrupted Save\" warning popup on the main menu on controller in some…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1846651706678658",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1846651706678658",
+     "short": "1.0.1 Known Issues"
+    },
+    {
+     "id": "steam-1846651706673783",
+     "date": "2026-10-14T10:03:17.000Z",
+     "title": "Our 1.0.1 update is now live! | Eye on Ashenfall",
+     "kind": "minor",
+     "why": "titel: \"1.0.1\"",
+     "summary": "Save Fixes The big headline for this one is a range of fixes targeting the disappearing world saves we've seen reported, as well as a catch-up mechanic for corrupted character saves that will let you drop in with aggregated stats and…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1846651706673783",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1846651706673783",
+     "short": "Our 1.0.1 update is now live! | Eye on Ashenfall"
+    },
+    {
+     "id": "steam-1846018067929978",
+     "date": "2026-10-08T14:47:14.000Z",
+     "title": "Our 1.0.0.8 patch is live!",
+     "kind": "major",
+     "why": "titel: \"is live\"",
+     "summary": "Hello adventurers! The 1.0.0.8 update is now live on XBOX, PS5, EGS, Steam, Jagex Launcher and Nintendo Switch 2. Dedicated Servers will need to be restarted to apply the hotfix. 1.0.0.8 Fix for an issue which would cause World Saves to…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1846018067929978",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1846018067929978",
+     "short": "Our 1.0.0.8 patch"
+    },
+    {
+     "id": "steam-1844751498233777",
+     "date": "2026-09-29T10:11:15.000Z",
+     "title": "1.0.0.6 is now Live!",
+     "kind": "major",
+     "why": "versie 1.0.0",
+     "summary": "Epic Games Store players are now back online and can enjoy Crossplay again! Resolved an issue where users could quit the Edit Appearance menu before the Character Save had completed. This is a preventative measure - work towards…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1844751498233777",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1844751498233777",
+     "short": "1.0.0.6 is now Live"
+    },
+    {
+     "id": "steam-1844751498218499",
+     "date": "2026-09-23T14:00:42.000Z",
+     "title": "1.0.0.5 Patch Notes - Releasing Friday",
+     "kind": "major",
+     "why": "versie 1.0.0",
+     "summary": "Hello adventurers! We’re targeting this hotfix to go live on Friday. We’re sharing the notes with you today so you’re aware of where we’re at, and we’ll be submitting it the consoles with the expectation that this verification will take…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1844751498218499",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1844751498218499",
+     "short": "1.0.0.5 - Releasing Friday"
+    },
+    {
+     "id": "steam-1844115010495474",
+     "date": "2026-09-18T16:56:42.000Z",
+     "title": "The Wrath of the Dragon Event is live TOMORROW!",
+     "kind": "major",
+     "why": "titel: \"is live\"",
+     "summary": "RuneScape: Dragonwilds is celebrating its launch with our biggest ever Creator-driven event: Wrath of the Dragons! Tomorrow, on Saturday 19th September, at 9AM PDT/12PM EDT/5PM BST/6PM CET, 32 creators will step into Dragonwilds’ 1.0…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1844115010495474",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1844115010495474",
+     "short": "The Wrath of the Dragon Event is live TOMORROW",
+     "also": [
+      {
+       "title": "Eye on Ashenfall | 1.0.0.4 Patch",
+       "url": "https://steamcommunity.com/games/1374490/announcements/detail/1844115010495925",
+       "date": "2026-09-18T19:58:55.000Z"
+      }
+     ]
+    },
+    {
+     "id": "steam-1843481262704158",
+     "date": "2026-09-15T10:15:40.000Z",
+     "title": "Eye on Ashenfall | Our 1.0 Release is live!",
+     "kind": "major",
+     "why": "titel: \"is live\"",
+     "summary": "Today marks the start of our next journey. Thank you to the millions (yes, millions!) of you who joined us during Early Access. We're now live on PlayStation 5 , Nintendo Switch 2, XBOX Series X | S and PC on Epic Games Store , Jagex…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1843481262704158",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1843481262704158",
+     "short": "Eye on Ashenfall | Our 1.0 Release"
+    },
+    {
+     "id": "steam-1839676055889536",
+     "date": "2026-07-31T23:16:01.000Z",
+     "title": "0.12.1.3 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "Dedicated Servers will need to be restarted to sync updates. 0.12.1.3 - Bombastic-Aardvark is Live! Here's what we're resolving in this hotfix. Resolved an issue where users would take excessive fall damage when jumping over any height…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1839676055889536",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1839676055889536",
+     "short": "0.12.1.3 is now live"
+    },
+    {
+     "id": "steam-1839676055888596",
+     "date": "2026-07-31T15:40:11.000Z",
+     "title": "0.12.1.2 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "Dedicated Servers will need to be restarted to sync updates. Here's what we're fixing in this hotfix. Resolved an issue where users couldn't use Mounts after completing an Agility Course. Fixed an issue with shadows not showing…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1839676055888596",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1839676055888596",
+     "short": "0.12.1.2 is now live"
+    },
+    {
+     "id": "steam-1839676055885748",
+     "date": "2026-07-30T16:08:50.000Z",
+     "title": "0.12.1.1 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "Dedicated Servers will need to be restarted to sync updates. Here's what we're fixing in this hotfix. Resolved an issue affecting the Great Body Robbery where players could soft-lock themselves out of dialogue. Agility Completion Times…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1839676055885748",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1839676055885748",
+     "short": "0.12.1.1 is now live"
+    },
+    {
+     "id": "steam-1839676055882020",
+     "date": "2026-07-29T09:43:39.000Z",
+     "title": "0.12.1 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "Agility With the 0.12.1 release, we're delighted to be introducing a long-overdue addition to RuneScape: Dragonwilds - Agility! Our latest skill will allow you to build up your stamina and sculpt yourself into a speed machine. Across…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1839676055882020",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1839676055882020",
+     "short": "0.12.1 is now live"
+    },
+    {
+     "id": "steam-1839041357032165",
+     "date": "2026-07-25T15:46:36.000Z",
+     "title": "Eye on Ashenfall | 0.12.1 - Agility, QoL and the Road to Kuldra",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "Hello Adventurers! Dragonwilds' final update before the Scorned Wilderness Raid arrives is coming to Steam Early Access soon ! Let's get an early look at what it'll contain: Agility With the 0.12.1 release, we're delighted to be…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1839041357032165",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1839041357032165",
+     "short": "Eye on Ashenfall | 0.12.1 - Agility, QoL and the Road to Kuldra"
+    },
+    {
+     "id": "steam-1836506165581094",
+     "date": "2026-07-08T16:07:23.000Z",
+     "title": "0.12.1 and the Road to Release",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "\"She is here: the pinnacle of dragon creation, the queen, fused with divine blood and now housing the elemental power of my kin.\" - Rasthin Hello adventurers! Our road to the end of Kuldra's Saga is clear. Our 0.12.1 update will be the…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165581094",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165581094",
+     "short": "0.12.1 and the Road to Release"
+    },
+    {
+     "id": "steam-1836506165564830",
+     "date": "2026-07-01T09:26:03.000Z",
+     "title": "0.12.0.8 is going live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.0\"",
+     "summary": "Heads up adventurers! We'll be shipping another hotfix this morning - your dedicated servers will need to be restarted to apply the update! Kharidian Flax and Redberry Floor Pieces will no longer cause a crash if you log out standing on…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165564830",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165564830",
+     "short": "0.12.0.8 is going live"
+    },
+    {
+     "id": "steam-1836506165555717",
+     "date": "2026-06-27T02:52:55.000Z",
+     "title": "0.12.0.7 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.0\"",
+     "summary": "This resolves an issue where users with the Fire Cape were prompted with an error message preventing sign-ins.",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165555717",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165555717",
+     "short": "0.12.0.7 is now live"
+    },
+    {
+     "id": "steam-1836506165554537",
+     "date": "2026-06-26T16:21:51.000Z",
+     "title": "Combat Rework: Stamina, Parrying, Dodging and Animation Cancels | 0.12.1 Preview",
+     "kind": "minor",
+     "why": "titel: \"0.12.1\"",
+     "summary": "We're making combat less clunky - here's a look at what's coming in our next few updates. For a long time, we've been listening to feedback around combat - your steam reviews, your comments on Reddit and Discord, and replies on our…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165554537",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165554537",
+     "short": "Combat Rework: Stamina, Parrying, Dodging and Animation Cancels | 0.12.1 Preview"
+    },
+    {
+     "id": "steam-1836506165551847",
+     "date": "2026-06-25T21:03:46.000Z",
+     "title": "0.12.0.5 is now live!",
+     "kind": "minor",
+     "why": "titel: \"0.12.0\"",
+     "summary": "Dedicated Servers will need to be restarted to apply the update. This patch resolves an issue where the Tzhaar-Ket-Om would crash the game after doing a specific chain of inputs.",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165551847",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165551847",
+     "short": "0.12.0.5 is now live"
+    },
+    {
+     "id": "steam-1836506165549680",
+     "date": "2026-06-25T15:02:10.000Z",
+     "title": "0.12.0.4 is live!",
+     "kind": "major",
+     "why": "titel: \"is live\"",
+     "summary": "Resolved an issue where various fishing locations were unusable. Adamant Bolts can now be created without needing to first crafting Adamant Arrows. Tok-Xil enemies now correctly drop items on death as intended. Removed the old \"Hard…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165549680",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165549680",
+     "short": "0.12.0.4"
+    },
+    {
+     "id": "steam-1836506165546112",
+     "date": "2026-06-24T14:08:08.000Z",
+     "title": "0.12.0.2 & Investigating Issues",
+     "kind": "minor",
+     "why": "titel: \"0.12.0\"",
+     "summary": "Hello 'Scapers, we're back at it. Another scorching day under the sun, and Umbral Sands is pretty toasty too! Last night we deployed 0.12.0.2 - This patch re-enables localisation support for Steam Clients - the language your Steam…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1836506165546112",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1836506165546112",
+     "short": "0.12.0.2 & Investigating Issues"
+    },
+    {
+     "id": "steam-1835871199316043",
+     "date": "2026-06-23T16:15:44.000Z",
+     "title": "Eye on Ashenfall | 0.12.0.1",
+     "kind": "minor",
+     "why": "titel: \"0.12.0\"",
+     "summary": "This fix resolves issues where achievements were not unlocking correctly!",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1835871199316043",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1835871199316043",
+     "short": "Eye on Ashenfall | 0.12.0.1"
+    },
+    {
+     "id": "steam-1835871199313608",
+     "date": "2026-06-22T17:34:45.000Z",
+     "title": "Eye on Ashenfall | 0.12.0",
+     "kind": "major",
+     "why": "lange notes, 40× nieuw/toegevoegd",
+     "summary": "Hello Adventurers! We're back with yet another Major Update - tomorrow, we release the Umbral Sands! We're also on sale from NOW until June 25th, at 30% off! Explore an entire new region, inspired by the iconic deserts of mainland…",
+     "url": "https://steamcommunity.com/games/1374490/announcements/detail/1835871199313608",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1374490/announcements/detail/1835871199313608",
+     "short": "Eye on Ashenfall | 0.12.0"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "s1343370",
+   "name": "Old School RuneScape",
+   "platform": "Steam",
+   "color": "#ff5d5d",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1343370/library_600x900_2x.jpg?t=1790764747",
+   "source": "steam",
+   "link": "",
+   "updates": [
+    {
+     "id": "steam-1850460852980676",
+     "date": "2026-11-25T10:48:30.000Z",
+     "title": "The Graveyard | Quest Month Week IV",
+     "kind": "major",
+     "why": "21× \"new\" in tekst",
+     "summary": "The Graveyard, a new Master tier quest that continues Olaf's story, is here! Plus, a new Agility Course with a hybrid intensity pattern awaits those who answer the call and complete the quest! Changelog - November 25th …",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1850460852980676",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1850460852980676",
+     "short": "The Graveyard | Quest Month Week IV"
+    },
+    {
+     "id": "steam-1847920302251151",
+     "date": "2026-11-03T08:38:06.000Z",
+     "title": "Quest Month Kick Off, TFA Tweaks & More!",
+     "kind": "major",
+     "why": "29× \"new\" in tekst",
+     "summary": "Quest Month begins with two new surprise quests and questing-related QoL improvements, while Hardcore Worlds open tomorrow at 11:00 UTC! Today's game update schedule is planned as follows: 08:30 UTC - The 45-minute countdown timer…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1847920302251151",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1847920302251151",
+     "short": "Quest Month Kick Off, TFA Tweaks & More"
+    },
+    {
+     "id": "steam-1839676055882061",
+     "date": "2026-07-29T09:57:13.000Z",
+     "title": "Wyrmscraig is OUT NOW! | July 29th",
+     "kind": "major",
+     "why": "titel: \"OUT NOW\"",
+     "summary": "Wyrmscraig, a player-designed island in collaboration with Gnome , will be OUT NOW ! Get stuck into the new quest, new Slayer Master Mortimer, repeatable boss, brand new skilling activities and rewards! Changelog - July 29th …",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1839676055882061",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1839676055882061",
+     "short": "Wyrmscraig"
+    },
+    {
+     "id": "steam-1836506165580125",
+     "date": "2026-07-08T09:45:41.000Z",
+     "title": "The Blood Moon Rises Tweaks & Fixes | July 8th",
+     "kind": "minor",
+     "why": "titel: \"Fixes\"",
+     "summary": "This week's update brings the first round of post-launch tweaks and fixes for The Blood Moon Rises, alongside a handful of improvements to the Trouver System! Changelog - July 8th [expand type=details expanded=false] The Blood Moon…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1836506165580125",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1836506165580125",
+     "short": "The Blood Moon Rises Tweaks & Fixes"
+    },
+    {
+     "id": "steam-1836506165561798",
+     "date": "2026-06-30T08:01:36.000Z",
+     "title": "Blood Moon Rises Out Now! | June 30th",
+     "kind": "major",
+     "why": "titel: \"Out Now\"",
+     "summary": "The Blood Moon rises today, bringing the long-awaited finale of the Myreque saga to Old School! For the latest on all current known issues & fixes, head here. A quick note for RuneLite users: The Blood Moon Rises makes heavy use of…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1836506165561798",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1836506165561798",
+     "short": "Blood Moon Rises"
+    },
+    {
+     "id": "steam-1834602721184344",
+     "date": "2026-06-03T09:47:48.000Z",
+     "title": "New Regional Worlds Launch TODAY! | June 3rd",
+     "kind": "major",
+     "why": "23× \"new\" in tekst",
+     "summary": "Heads up 'Scapers: There will be no game update next Wednesday on June 10th, as the team will be focusing on ideating for passion projects for Game Jam VIII. However, we will still be opening the Rewards Shop for Leagues VI: Demonic…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1834602721184344",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1834602721184344",
+     "short": "New Regional Worlds Launch TODAY"
+    },
+    {
+     "id": "steam-1832700592785830",
+     "date": "2026-05-13T09:45:58.000Z",
+     "title": "Sailing Changes and Gem Bag Expansion | May 13th",
+     "kind": "major",
+     "why": "titel: \"Expansion\"",
+     "summary": "The first batch of Sailing improvements announced earlier this week has arrived! Plus, four new gem container options and more Leagues VI changes... Changelog - May 13th [expand type=details expanded=false] Sailing Improvements Mapped…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1832700592785830",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1832700592785830",
+     "short": "Sailing Changes and Gem Bag Expansion"
+    },
+    {
+     "id": "steam-1832065502808495",
+     "date": "2026-05-06T10:43:33.000Z",
+     "title": "Further Leagues VI Changes",
+     "kind": "minor",
+     "why": "Steam-tag patchnotes",
+     "summary": "This week brings further Leagues VI changes and a bunch of Sailing improvements! Changelog - May 6th [expand type=details expanded=false] Leagues VI Changes Added an extra free Pact reset which will be granted when you open the Pacts…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1832065502808495",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1832065502808495",
+     "short": "Further Leagues VI Changes"
+    },
+    {
+     "id": "steam-1830797770232662",
+     "date": "2026-04-23T09:45:34.000Z",
+     "title": "Leagues VI Changes | April 23rd",
+     "kind": "major",
+     "why": "lange notes, 13× nieuw/toegevoegd",
+     "summary": "Theories have met power - what a week it's been! Take a look at the initial tweaks for Leagues VI: Demonic Pacts... Changelog - April 23rd [expand type=details expanded=false] Leagues VI Changes \"Defeat Hueycoatl 1 time\" has now become…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1830797770232662",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1830797770232662",
+     "short": "Leagues VI Changes"
+    },
+    {
+     "id": "steam-1830163047254214",
+     "date": "2026-04-15T08:54:27.000Z",
+     "title": "Leagues VI is OUT NOW! | April 15th",
+     "kind": "major",
+     "why": "titel: \"OUT NOW\"",
+     "summary": "Changelog - April 15th [expand type=details expanded=false] Leagues VI: Demonic Pacts Leagues VI: Demonic Pacts worlds will go online today at 10:30am UTC. Just like previous iterations, we've made some big changes which were gently…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1830163047254214",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1830163047254214",
+     "short": "Leagues VI"
+    },
+    {
+     "id": "steam-1827626365767755",
+     "date": "2026-03-25T10:47:34.000Z",
+     "title": "Easter 2026 & PvP QoL Improvements | March 25th",
+     "kind": "major",
+     "why": "lange notes, 19× nieuw/toegevoegd",
+     "summary": "This week brings spring spirit to Gielinor and a whole heap of PvP QoL improvements! Changelog - March 25th [expand type=details expanded=false] Easter 2026 Event The Easter Event has arrived with a familiar sense of mystery... Chat…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1827626365767755",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1827626365767755",
+     "short": "Easter 2026 & PvP QoL Improvements"
+    },
+    {
+     "id": "steam-1827626365749880",
+     "date": "2026-03-18T10:45:15.000Z",
+     "title": "Boat Combat Improvements | March 18th",
+     "kind": "major",
+     "why": "lange notes, 22× nieuw/toegevoegd",
+     "summary": "We're launching a number of boat combat improvements! Changelog - March 18th [expand type=details expanded=false] Sailing Combat Fixes Cannons have been rebalanced. They shoot slower but hit harder. You can now build two cannons on the…",
+     "url": "https://steamcommunity.com/games/1343370/announcements/detail/1827626365749880",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/1343370/announcements/detail/1827626365749880",
+     "short": "Boat Combat Improvements"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "s216150",
+   "name": "MapleStory",
+   "platform": "Steam",
+   "color": "#4fd1c5",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/216150/b87d53990f5e2b7cc52bd8077bb3cb9a95aff899/library_capsule_2x.jpg?t=1796862865",
+   "source": "steam",
+   "link": "",
+   "updates": [
+    {
+     "id": "steam-1851729137108442",
+     "date": "2026-12-09T00:00:12.000Z",
+     "title": "December Update: Hearth and Hollow Patch Notes",
+     "kind": "major",
+     "why": "titel: \"December Update\"",
+     "summary": "…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1851729137108442",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1851729137108442",
+     "short": "December Update: Hearth and Hollow"
+    },
+    {
+     "id": "steam-1851095567570843",
+     "date": "2026-12-03T00:42:52.000Z",
+     "title": "December Update: Hearth & Hollow Update Preview",
+     "kind": "major",
+     "why": "titel: \"December Update\"",
+     "summary": "Guilds have finally arrived, so gather your crew, take on a brand-new party quest in Forgotten Hollow , or face a new field boss on the shores of Florina Beach . And of course, Happyville is all decked out for the holidays, with festive…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1851095567570843",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1851095567570843",
+     "short": "December Update: Hearth & Hollow Update Preview"
+    },
+    {
+     "id": "steam-1851095567566730",
+     "date": "2026-12-02T02:51:42.000Z",
+     "title": "[Completed] Scheduled Minor Patch - December 3, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "[img src=\" \\[Updated 12/03 at 11:54 PM PST] The maintenance has been completed and we have extended Cash Shop items in your inventory for 5 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1851095567566730",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1851095567566730",
+     "short": "[Completed] Scheduled Minor Patch"
+    },
+    {
+     "id": "steam-1849827110444197",
+     "date": "2026-11-24T00:04:55.000Z",
+     "title": "[Completed] Scheduled Maintenance - November 24, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 11/24 at 9:16 AM PST] The maintenance has been completed and we have extended Cash Shop items in your inventory for 3 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. MapleStory…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849827110444197",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849827110444197",
+     "short": "[Completed] Scheduled Maintenance"
+    },
+    {
+     "id": "steam-1849827110434166",
+     "date": "2026-11-21T00:37:02.000Z",
+     "title": "[Completed] Unscheduled Quanah World Channel Maintenance - November 20, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 11/20 at 6:20 PM PST] The channel maintenance has been completed. Thank you for your patience. We will be performing an unscheduled channel maintenance for Event World: Quanah today, Friday, November 20, 2026 at 5:00 PM PST…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849827110434166",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849827110434166",
+     "short": "[Completed] Unscheduled Quanah World Channel Maintenance"
+    },
+    {
+     "id": "steam-1849827110426700",
+     "date": "2026-11-19T01:46:04.000Z",
+     "title": "[Completed] Scheduled Cash Shop Maintenance - November 19, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[img src=\" \\[Updated 11/19 at 6:36 AM PDT] Cash Shop maintenance has been completed. Cash Shop and Billing/Payments have been reenabled thank you for your patience. MapleStory Classic World will be performing a Cash Shop maintenance…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849827110426700",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849827110426700",
+     "short": "[Completed] Scheduled Cash Shop Maintenance"
+    },
+    {
+     "id": "steam-1849827110425885",
+     "date": "2026-11-18T20:23:22.000Z",
+     "title": "[Completed] Scheduled Minor Patch - November 19, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "[img src=\" \\[Updated 11/19 at 12:00 PM PST] The maintenance has been completed and we have extended Cash Shop items in your inventory for 7 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849827110425885",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849827110425885",
+     "short": "[Completed] Scheduled Minor Patch"
+    },
+    {
+     "id": "steam-1849192144185355",
+     "date": "2026-11-13T01:20:19.000Z",
+     "title": "[Completed] Unscheduled Quanah World Channel Maintenance - November 12, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 8:50 PM PDT] The channel maintenance has been completed. Thank you for your patience. We will be performing an unscheduled channel maintenance for Event World: Quanah today, Thursday, November 12, 2026 at 5:20 PM PST (8:20 PM…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849192144185355",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849192144185355",
+     "short": "[Completed] Unscheduled Quanah World Channel Maintenance"
+    },
+    {
+     "id": "steam-1849192144185233",
+     "date": "2026-11-13T00:19:17.000Z",
+     "title": "November Update: Forgotten Hollow Preview",
+     "kind": "major",
+     "why": "titel: \"November Update\"",
+     "summary": "The wait is over! Forgotten Hollow has been uncovered with new shops and a field boss waiting inside! Autumn has also arrived with Grandma Benson back in the kitchen for Thanksgiving. Help her gather Pumpkin Pie ingredients and catch a…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849192144185233",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849192144185233",
+     "short": "November Update: Forgotten Hollow Preview"
+    },
+    {
+     "id": "steam-1849192144176710",
+     "date": "2026-11-11T00:34:40.000Z",
+     "title": "v.272 - Maplayer One Patch Notes",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1849192144176710",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1849192144176710",
+     "short": "V.272 - Maplayer One"
+    },
+    {
+     "id": "steam-1848557880480504",
+     "date": "2026-11-04T19:03:57.000Z",
+     "title": "[Completed] Unscheduled Maintenance - November 4, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 11/4 at 4:54 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 2 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. We will be…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1848557880480504",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1848557880480504",
+     "short": "[Completed] Unscheduled Maintenance"
+    },
+    {
+     "id": "steam-1847920302240461",
+     "date": "2026-10-30T21:03:40.000Z",
+     "title": "[Completed] Unscheduled Emergency Maintenance - October 30, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 10/30 at 4:25 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 2 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. Hi…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1847920302240461",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1847920302240461",
+     "short": "[Completed] Unscheduled Emergency Maintenance"
+    },
+    {
+     "id": "steam-1847920302229649",
+     "date": "2026-10-28T04:50:59.000Z",
+     "title": "[Completed] Scheduled Maintenance - October 29, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[ Updated October 29 at 9:00 AM PDT ] The maintenance has been completed and we have extended Cash Shop items in your inventory for 3 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. We…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1847920302229649",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1847920302229649",
+     "short": "[Completed] Scheduled Maintenance"
+    },
+    {
+     "id": "steam-1847920302229594",
+     "date": "2026-10-28T04:10:12.000Z",
+     "title": "[Completed] Scheduled Minor Patch Maintenance - October 29, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "[Updated 10/29 at 10:14 AM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 8 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. We will…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1847920302229594",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1847920302229594",
+     "short": "[Completed] Scheduled Minor Patch Maintenance"
+    },
+    {
+     "id": "steam-1847286114033932",
+     "date": "2026-10-22T19:08:59.000Z",
+     "title": "[Completed] Unscheduled Maintenance - October 22, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[img src=\" \\[Updated 10/22 at 2:14 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 2 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1847286114033932",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1847286114033932",
+     "short": "[Completed] Unscheduled Maintenance"
+    },
+    {
+     "id": "steam-1846651706672986",
+     "date": "2026-10-14T02:47:17.000Z",
+     "title": "[Completed] Scheduled Minor Patch Maintenance - October 15, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "[img src=\" \\[ Updated October 15 at 10:50 AM PDT ] The maintenance has been completed and we have extended Cash Shop items in your inventory for 3 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1846651706672986",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1846651706672986",
+     "short": "[Completed] Scheduled Minor Patch Maintenance"
+    },
+    {
+     "id": "steam-1846018067930932",
+     "date": "2026-10-08T17:58:03.000Z",
+     "title": "[Completed] Scheduled Minor Patch Maintenance - October 8, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "[Updated October 8 at 10:53 AM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 7 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. We…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1846018067930932",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1846018067930932",
+     "short": "[Completed] Scheduled Minor Patch Maintenance"
+    },
+    {
+     "id": "steam-1846018067929763",
+     "date": "2026-10-08T13:51:05.000Z",
+     "title": "[Completed] Unscheduled Maintenance - October 8, 2026",
+     "kind": "minor",
+     "why": "titel: \"Maintenance\"",
+     "summary": "[Updated 10/8 at 8:25 AM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 2 hours. Please restart your Nexon Launcher or Steam to ensure you receive the latest client update. We will be…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1846018067929763",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1846018067929763",
+     "short": "[Completed] Unscheduled Maintenance"
+    },
+    {
+     "id": "steam-1844115010487909",
+     "date": "2026-09-16T02:02:21.000Z",
+     "title": "[Completed] Scheduled Minor Patch Maintenance - September 17, 2026",
+     "kind": "minor",
+     "why": "titel: \"Patch\"",
+     "summary": "\\[Updated September 17 at 12:03 PM PDT] The maintenance has been completed and we have extended Cash Shop items in your inventory for 7 hours . Please restart your Nexon Launcher or Steam to ensure you receive the latest client update.…",
+     "url": "https://steamcommunity.com/games/216150/announcements/detail/1844115010487909",
+     "appUrl": "steam://openurl/https://steamcommunity.com/games/216150/announcements/detail/1844115010487909",
+     "short": "[Completed] Scheduled Minor Patch Maintenance"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "s2769570",
+   "name": "Fable",
+   "platform": "Steam",
+   "color": "#f2d230",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2769570/2ec61bc4af6cbd99d7a25ad392e66f17bb6cb0fb/library_capsule_2x.jpg?t=1796847027",
+   "source": "steam",
+   "link": "",
+   "updates": [],
+   "error": ""
+  },
+  {
+   "id": "ootr",
+   "name": "Zelda: Ocarina of Time",
+   "platform": "Switch 2",
+   "color": "#7ee081",
+   "cover": "",
+   "source": "nintendo",
+   "link": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859",
+   "updates": [
+    {
+     "id": "nin-ootr-1.1.3",
+     "date": "2026-12-01T12:00:00.000Z",
+     "title": "Versie 1.1.3",
+     "kind": "minor",
+     "why": "1× opgelost",
+     "summary": "Bug Fixes Fixed an issue where time trial results in Hall of Fallen Foes were not being recorded correctly. Note: The latest update data is required to use the game-linked features in ZELDA NOTES. Past updates",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859",
+     "short": "Versie 1.1.3"
+    },
+    {
+     "id": "nin-ootr-1.1.2",
+     "date": "2026-11-25T12:00:00.000Z",
+     "title": "Versie 1.1.2",
+     "kind": "minor",
+     "why": "2× opgelost",
+     "summary": "Bug Fixes Fixed an issue where the event \"Malon's Friend\" could not be progressed. Even if you have already encountered this issue, downloading the update data will allow you to proceed with the event. Fixed several issues to ensure a…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859",
+     "short": "Versie 1.1.2"
+    },
+    {
+     "id": "nin-ootr-1.1.1",
+     "date": "2026-11-04T12:00:00.000Z",
+     "title": "Versie 1.1.1",
+     "kind": "minor",
+     "why": "0× opgelost",
+     "summary": "ZELDA NOTES is now supported. After updating the software, please follow the instructions displayed at the start of the game to configure ZELDA NOTES. Several issues have been addressed to improve the gameplay experience. --> Was this…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71859",
+     "short": "Versie 1.1.1"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "nssr",
+   "name": "Switch Sports Resort",
+   "platform": "Switch 2",
+   "color": "#ff5d5d",
+   "cover": "",
+   "source": "nintendo",
+   "link": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71855",
+   "updates": [
+    {
+     "id": "nin-nssr-1.1.0",
+     "date": "2026-10-21T12:00:00.000Z",
+     "title": "Versie 1.1.0",
+     "kind": "major",
+     "why": "3× toegevoegd/nieuw",
+     "summary": "Mii characters Players can now adjust the appearance rate of Mii characters. This setting can be found under Options → User Settings → Other. This option applies to offline competitive sports only. Choosing Always will make it so guest…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/71855",
+     "short": "Versie 1.1.0"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "id": "fn",
+   "name": "Fortnite",
+   "platform": "Epic",
+   "color": "#b48cff",
+   "cover": "",
+   "source": "todo",
+   "link": "https://www.fortnite.com/news",
+   "updates": [],
    "error": ""
   }
  ]
