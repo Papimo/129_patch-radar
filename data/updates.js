@@ -1,5 +1,5 @@
 window.PATCH_DATA = {
- "generated": "2026-12-10T23:28:21.520Z",
+ "generated": "2026-12-10T23:45:09.572Z",
  "games": [
   {
    "id": "hd2",
@@ -517,9 +517,90 @@ window.PATCH_DATA = {
    "platform": "Switch 2",
    "color": "#41b8ff",
    "cover": "",
-   "source": "todo",
-   "link": "https://www.nintendo.com/",
-   "updates": [],
+   "source": "nintendo",
+   "link": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+   "updates": [
+    {
+     "id": "nin-mkw-1.9.1",
+     "date": "2026-12-03T12:00:00.000Z",
+     "title": "Versie 1.9.1",
+     "kind": "minor",
+     "why": "6× opgelost",
+     "summary": "Fixed an issue where the display and movement of courses, vehicles, item boxes, etc., would be incorrect when playing a replay through Replay in the main menu. Note: This fix applies to replays saved in Ver. 1.9.1 or later. It does not…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Versie 1.9.1"
+    },
+    {
+     "id": "nin-mkw-1.9.0",
+     "date": "2026-11-24T12:00:00.000Z",
+     "title": "Versie 1.9.0",
+     "kind": "major",
+     "why": "3× toegevoegd/nieuw",
+     "summary": "Feather Rally and Lucky Cat Rally have been added to Knockout Tour. You can select these if you have played one of the rallies in Knockout Tour. The following courses have been added to VS Race, Time Trials, and races in Online Play and…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Feather Rally and Lucky Cat Rally"
+    },
+    {
+     "id": "nin-mkw-1.8.0",
+     "date": "2026-09-09T12:00:00.000Z",
+     "title": "Versie 1.8.0",
+     "kind": "major",
+     "why": "4× toegevoegd/nieuw",
+     "summary": "Propeller Rally and Turnip Rally have been added to Knockout Tour. You can select these if you have played one of the rallies in Knockout Tour. The following courses have been added to VS Race, Time Trials, and races in Online Play and…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Propeller Rally and Turnip Rally"
+    },
+    {
+     "id": "nin-mkw-1.7.0",
+     "date": "2026-06-30T12:00:00.000Z",
+     "title": "Versie 1.7.0",
+     "kind": "major",
+     "why": "3× toegevoegd/nieuw",
+     "summary": "Drill Rally and Boomerang Rally have been added to Knockout Tour. You can select these if you have played one of the rallies in Knockout Tour. When you are using Photo Mode on the pause menu, you can now add stickers. You can add…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Drill Rally and Boomerang Rally"
+    },
+    {
+     "id": "nin-mkw-1.6.1",
+     "date": "2026-04-09T12:00:00.000Z",
+     "title": "Versie 1.6.1",
+     "kind": "minor",
+     "why": "3× opgelost",
+     "summary": "Fixed an issue where you would sometimes not get a speed boost upon landing after starting a rail ride following a Jump Boost or similar action. Fixed an issue where the game would sometimes end when switching between TV mode and…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Versie 1.6.1"
+    },
+    {
+     "id": "nin-mkw-1.6.0",
+     "date": "2026-03-30T12:00:00.000Z",
+     "title": "Versie 1.6.0",
+     "kind": "major",
+     "why": "1× toegevoegd/nieuw",
+     "summary": "Added Bob-omb Blast as a Battle mode. You can have up to 10 Bob-ombs on hand at a time. The distance Bob-ombs can be thrown depends on how long you hold the L Button. Adjusted the performance of Bullet Bill. Increased their range of…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Bob-omb Blast"
+    },
+    {
+     "id": "nin-mkw-1.5.0",
+     "date": "2026-01-21T12:00:00.000Z",
+     "title": "Versie 1.5.0",
+     "kind": "major",
+     "why": "1× toegevoegd/nieuw",
+     "summary": "Added team races to Knockout Tour when playing in a room during “Online Play” and “Wireless Play”. The game now supports the Polish language. Note: You can change your selected language using the “Language” setting in the “System” menu…",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Team races"
+    },
+    {
+     "id": "nin-mkw-1.4.1",
+     "date": "2025-12-15T12:00:00.000Z",
+     "title": "Versie 1.4.1",
+     "kind": "minor",
+     "why": "2× opgelost",
+     "summary": "Fixed an issue where, if a player disconnects and reconnects a controller, the game may not progress as normal. When this issue occurs, there are times when ghost data from Time Trials will be deleted without warning from “View Rankings.”",
+     "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580",
+     "short": "Versie 1.4.1"
+    }
+   ],
    "error": ""
   }
  ]

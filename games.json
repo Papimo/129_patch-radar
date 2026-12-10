@@ -2,5 +2,5 @@
   { "id": "hd2", "name": "Helldivers 2", "platform": "Steam", "color": "#f2d230", "source": { "type": "steam", "appid": 553850 } },
   { "id": "fh6", "name": "Forza Horizon 6", "platform": "Steam", "color": "#ff4fa3", "source": { "type": "steam", "appid": 2483190 } },
   { "id": "gta6", "name": "GTA 6", "platform": "PS5 / Xbox", "color": "#ff7a3d", "source": { "type": "todo", "link": "https://www.rockstargames.com/newswire" } },
-  { "id": "mkw", "name": "Mario Kart World", "platform": "Switch 2", "color": "#41b8ff", "source": { "type": "todo", "link": "https://www.nintendo.com/" } }
+  { "id": "mkw", "name": "Mario Kart World", "platform": "Switch 2", "color": "#41b8ff", "source": { "type": "nintendo", "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580", "link": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68580" } }
 ]

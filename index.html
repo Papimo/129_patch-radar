@@ -143,7 +143,7 @@ function label(g) {
   return `<div class="lab" data-g="${g.id}">${verdict(g)}<b title="${esc(u.title)}">${esc(u.short || u.title)}</b><span class="age">${ago(u.date)}${anyNew ? '<span class="new-dot" title="nieuw sinds je vorige bezoek"></span>' : ''}</span></div>`;
 }
 const OLD = 30, HIDE = 90;   // dagen: grijs / ingeklapt
-const src = g => g.source === 'steam' ? 'Steam' : 'de bron';
+const src = g => ({ steam: 'Steam', nintendo: 'Nintendo' })[g.source] || 'de bron';
 function entry(u, g) {
   const why = `${u.kind === 'major' ? 'nieuwe content' : 'klein'}: ${u.why}`;
   return `<li class="${days(u.date) > OLD ? 'old' : ''}"><div class="row">
